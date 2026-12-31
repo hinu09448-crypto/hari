@@ -414,7 +414,7 @@ function tick() {
         Math.floor(remaining % 3600000 / 60000),
         Math.floor(remaining % 60000 / 1000)
     ];
-
+ 
     ["d", "h", "m", "s"].forEach((id, i) => {
         el(id).textContent =
             String(values[i]).padStart(2, "0");
